@@ -1,5 +1,7 @@
 # Grounded Text-to-SQL Data Quality Agent
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/iamadi12/text-to-sql-dq-agent)
+
 Ask data-quality questions in plain English and get answers from governed, tested SQL —
 not hallucinated queries.
 
@@ -14,6 +16,17 @@ not hallucinated queries.
         └── no playbook matches? ──► LLM writes SQL from the grounded schema
                                      ──► read-only guard ──► execute
 ```
+
+
+## Run it in your browser (nothing to install)
+Click **Open in GitHub Codespaces** above (or **Code → Codespaces → Create codespace**).
+Dependencies install automatically; then run in the terminal:
+```bash
+python sample_data.py
+python agent.py "Are there any missing months for Oncoviva?"
+pytest -q
+```
+When you're done, delete the codespace from github.com/codespaces to free your free-tier hours.
 
 ## Why this design
 LLMs writing SQL from scratch tend to invent filter values (`'Onco Viva'`, `'WEST'`) and

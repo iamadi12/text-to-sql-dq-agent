@@ -1,0 +1,6 @@
+{
+  "name": "text-to-sql-dq-agent",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "pip install -r requirements.txt",
+  "customizations": { "vscode": { "extensions": ["ms-python.python"] } }
+}
